@@ -1,0 +1,8 @@
+=== Volume Estimation Results ===
+Number of input frames: 48
+Depth scale used (m per normalized unit): 0.01
+Voxel size (m): 0.002
+Estimated volume (Poisson tetra sum) m^3: 5.083178e-08
+Estimated volume (voxel count) m^3: 4.000000e-07
+Final chosen volume (m^3): 5.083178e-08
+Final chosen volume (liters): 0.000051
